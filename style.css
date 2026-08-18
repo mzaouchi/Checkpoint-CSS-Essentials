@@ -1,0 +1,785 @@
+/* =========================================
+   GENERAL
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.header {
+    background-color: #020617;
+    border-bottom: 1px solid #334155;
+    padding: 20px 5%;
+}
+
+.navbar {
+    text-align: center;
+}
+
+/* Logo */
+
+.logo {
+    display: inline-block;
+    width: 35%;
+    margin: 0;
+    text-align: left;
+    color: white;
+    font-size: 28px;
+    vertical-align: middle;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+/* Navigation */
+
+.nav-list {
+    display: inline-block;
+    width: 60%;
+    margin: 0;
+    padding: 0;
+    text-align: right;
+    vertical-align: middle;
+}
+
+.nav-list li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.nav-list a {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+.nav-list a:hover {
+    color: #38bdf8;
+}
+
+
+/* =========================================
+   HOME / HERO
+========================================= */
+
+.hero {
+    padding: 100px 5%;
+    background-color: #0f172a;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero-text {
+    display: inline-block;
+    width: 60%;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.hero-image {
+    display: inline-block;
+    width: 35%;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #38bdf8;
+}
+
+.welcome {
+    color: #38bdf8;
+    font-size: 18px;
+}
+
+.hero h2 {
+    margin: 5px 0;
+
+    color: white;
+
+    font-size: 55px;
+
+    line-height: 1.1;
+}
+
+.hero h3 {
+    color: #94a3b8;
+
+    font-size: 28px;
+
+    font-weight: 400;
+
+    margin: 20px 0;
+}
+
+.hero-text > p {
+    color: #94a3b8;
+
+    font-size: 17px;
+
+    max-width: 600px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    margin-right: 10px;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+.primary {
+    background-color: #38bdf8;
+
+    color: #020617;
+}
+
+.primary:hover {
+    background-color: #7dd3fc;
+}
+
+.secondary {
+    border: 1px solid #64748b;
+
+    color: #e2e8f0;
+}
+
+.secondary:hover {
+    border-color: #38bdf8;
+
+    color: #38bdf8;
+}
+
+
+/* =========================================
+   SECTIONS
+========================================= */
+
+.section {
+    padding: 90px 0;
+}
+
+.dark {
+    background-color: #020617;
+}
+
+.section-label {
+    color: #38bdf8;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+.section-title {
+    color: white;
+
+    font-size: 42px;
+
+    margin: 10px 0 25px;
+}
+
+.description {
+    color: #94a3b8;
+
+    max-width: 650px;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   VIDEO
+========================================= */
+
+.video-section {
+    padding: 80px 0;
+
+    text-align: center;
+
+    background-color: #020617;
+}
+
+.video {
+    width: 80%;
+    max-width: 800px;
+
+    margin: 30px auto;
+}
+
+.video iframe {
+    width: 100%;
+
+    height: 450px;
+
+    border: none;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.about {
+    text-align: center;
+}
+
+.about-text {
+    display: inline-block;
+
+    width: 50%;
+
+    vertical-align: top;
+
+    text-align: left;
+
+    padding-right: 30px;
+}
+
+.about-text p {
+    color: #94a3b8;
+
+    font-size: 17px;
+
+    margin-bottom: 20px;
+}
+
+.skills-box {
+    display: inline-block;
+
+    width: 45%;
+
+    vertical-align: top;
+
+    text-align: left;
+
+    background-color: #1e293b;
+
+    padding: 30px;
+
+    border-radius: 10px;
+}
+
+.skills-box h3 {
+    color: white;
+
+    margin-top: 0;
+}
+
+.skills span {
+    display: inline-block;
+
+    background-color: #0f172a;
+
+    color: #38bdf8;
+
+    border: 1px solid #334155;
+
+    padding: 6px 12px;
+
+    margin: 4px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   PROJECTS
+========================================= */
+
+.projects {
+    text-align: center;
+}
+
+.project-card {
+    display: inline-block;
+
+    width: 47%;
+
+    min-height: 300px;
+
+    vertical-align: top;
+
+    text-align: left;
+
+    margin: 1%;
+
+    padding: 30px;
+
+    background-color: #0f172a;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 10px;
+}
+
+.project-card:hover {
+    border-color: #38bdf8;
+}
+
+.project-number {
+    color: #38bdf8;
+
+    font-size: 14px;
+}
+
+.project-card h3 {
+    color: white;
+
+    font-size: 24px;
+}
+
+.project-card p {
+    color: #94a3b8;
+}
+
+.tags {
+    margin: 20px 0;
+}
+
+.tags span {
+    display: inline-block;
+
+    background-color: #1e293b;
+
+    color: #cbd5e1;
+
+    padding: 5px 10px;
+
+    margin: 3px;
+
+    border-radius: 4px;
+
+    font-size: 12px;
+}
+
+.project-card a {
+    color: #38bdf8;
+}
+
+
+/* =========================================
+   RESUME TABLE
+========================================= */
+
+.table-container {
+    overflow-x: auto;
+
+    margin-bottom: 50px;
+}
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: #0f172a;
+}
+
+th {
+    background-color: #1e293b;
+
+    color: #38bdf8;
+
+    text-align: left;
+
+    padding: 15px;
+}
+
+td {
+    color: #cbd5e1;
+
+    padding: 15px;
+
+    border-bottom: 1px solid #334155;
+}
+
+
+/* =========================================
+   RESUME CARDS
+========================================= */
+
+.resume-grid {
+    text-align: center;
+}
+
+.resume-card {
+    display: inline-block;
+
+    width: 47%;
+
+    vertical-align: top;
+
+    margin: 1%;
+
+    padding: 30px;
+
+    text-align: left;
+
+    background-color: #0f172a;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 10px;
+}
+
+.resume-card h3 {
+    color: white;
+}
+
+.resume-card li {
+    color: #cbd5e1;
+
+    margin-bottom: 20px;
+
+    padding-left: 10px;
+
+    border-left: 2px solid #38bdf8;
+}
+
+.resume-card p {
+    color: #94a3b8;
+}
+
+.sub-title {
+    margin-top: 30px;
+}
+
+
+/* =========================================
+   CV BUTTON
+========================================= */
+
+.cv-button {
+    margin-top: 30px;
+}
+
+
+/* =========================================
+   CONTACT FORM
+========================================= */
+
+.contact-form {
+    width: 80%;
+
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    padding: 35px;
+
+    background-color: #0f172a;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 10px;
+}
+
+.form-row {
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+
+    text-align: left;
+}
+
+.form-row .form-group {
+    display: inline-block;
+
+    width: 48%;
+
+    vertical-align: top;
+
+    margin-right: 1%;
+}
+
+.form-row .form-group:last-child {
+    margin-right: 0;
+}
+
+.form-group label {
+    display: block;
+
+    color: #cbd5e1;
+
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #020617;
+
+    color: white;
+
+    border: 1px solid #334155;
+
+    border-radius: 5px;
+
+    font-family: "Roboto", sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+
+    border-color: #38bdf8;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.checkbox {
+    margin-bottom: 25px;
+
+    color: #94a3b8;
+}
+
+.form-buttons {
+    text-align: left;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background-color: #020617;
+
+    border-top: 1px solid #1e293b;
+
+    padding: 40px 5%;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content > div {
+    display: inline-block;
+
+    width: 45%;
+
+    vertical-align: middle;
+
+    text-align: left;
+}
+
+.footer h3 {
+    color: white;
+
+    font-size: 24px;
+}
+
+.footer h3 span {
+    color: #38bdf8;
+}
+
+.footer p {
+    color: #64748b;
+}
+
+.footer-links {
+    display: inline-block;
+
+    width: 50%;
+
+    vertical-align: middle;
+
+    text-align: right;
+}
+
+.footer-links li {
+    display: inline-block;
+
+    margin-left: 20px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+}
+
+.footer-links a:hover {
+    color: #38bdf8;
+}
+
+.copyright {
+    text-align: center;
+
+    border-top: 1px solid #1e293b;
+
+    margin-top: 30px;
+
+    padding-top: 20px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .logo {
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+
+        margin-bottom: 15px;
+    }
+
+    .nav-list {
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .nav-list li {
+        margin: 5px 10px;
+    }
+
+    .hero-text,
+    .hero-image {
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .hero-text {
+        margin-bottom: 40px;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+
+    .about-text,
+    .skills-box {
+        display: block;
+
+        width: 100%;
+
+        margin-bottom: 30px;
+
+        padding-right: 0;
+    }
+
+    .project-card {
+        display: block;
+
+        width: 100%;
+
+        margin: 20px 0;
+    }
+
+    .resume-card {
+        display: block;
+
+        width: 100%;
+
+        margin: 20px 0;
+    }
+
+    .form-row .form-group {
+        display: block;
+
+        width: 100%;
+
+        margin-right: 0;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .footer-content > div,
+    .footer-links {
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+
+        margin-bottom: 20px;
+    }
+
+    .footer-links li {
+        margin: 5px 10px;
+    }
+}
